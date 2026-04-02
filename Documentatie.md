@@ -25,7 +25,7 @@ Mijn idee voor een concept is eigenlijk niet heel ingewikkeld, maar wel iets wat
 - Een detailpagine die de gekozen challenge toont inclusief info
 
 ## Welke web API's worden er dan gebruikt?
-Fetch API -> Activiteiten ophalen
+Fetch API / Bored API -> Activiteiten ophalen
 Canvas API -> Draaiende wiel tekenen en draaien
 LocalStorage API -> Laatste challenges bewaren
 
@@ -50,6 +50,16 @@ Ik heb geleerd wat Astro is en hoe dit ongeveer in elkaar zit. Ook heb ik weer e
 ## Wat ga ik morgen doen?
 Ik heb morgen de feedback gesprekken waarin ik te horen krijg of mijn idee wordt goedgekeurd of niet. Daarna ga ik verder met wat er dan wordt besproken in het gesprek.
 
+
+# Feedback gesprek 02-04
+Ik heb vandaag een feedback gesprek gehad samen met Cyd, en dit kwam uit dat gesprek:
+
+- Het rad zelf draaien door scroll oid
+- Het tekenen in canvas 
+- gsap draggable, hier zit inersia in
+- Ook alvast nadenken over uitbreidingsmogelijkheden voor als ik eerder klaar ben
+
+Hier ga ik dan volgende week mee aan de slag
 
 
 
