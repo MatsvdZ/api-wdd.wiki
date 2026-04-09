@@ -51,7 +51,7 @@ Ik heb geleerd wat Astro is en hoe dit ongeveer in elkaar zit. Ook heb ik weer e
 Ik heb morgen de feedback gesprekken waarin ik te horen krijg of mijn idee wordt goedgekeurd of niet. Daarna ga ik verder met wat er dan wordt besproken in het gesprek.
 
 
-# Feedback gesprek 02-04
+# Feedback gesprek (02-04)
 Ik heb vandaag een feedback gesprek gehad samen met Cyd, en dit kwam uit dat gesprek:
 
 - Het rad zelf draaien door scroll oid
@@ -61,6 +61,14 @@ Ik heb vandaag een feedback gesprek gehad samen met Cyd, en dit kwam uit dat ges
 
 Hier ga ik dan volgende week mee aan de slag
 
+
+
+## Voortgang week 1 (02-04)
+Ik heb deze week het begin gemaakt aan het vak API. We hebben een eerste idee bedacht en al een klein beetje geoefend met het fetchen van een API. Voor mijn eerste idee moest ik onderzoek doen naar verschillende API's die ik zou willen gebruiken. Dit staat allemaal bij het kopje [Concept 1](#concept-1) 
+
+
+### Volgende week
+Volgende week ga ik kijken of ik iets anders kan verzinnen voor een idee en hier natuurlijk ook een begin aan maken.
 
 
 # Concept 2
@@ -89,7 +97,7 @@ op de detailpagina komt dan te staan:
 - Eventueel als er tijd is afbeeldingen of extra content uit een tweede API?
 
 
-# Eerste checkout (08-04)
+# Tweede checkout (08-04)
 ## Wat heb ik vandaag gedaan?
 We begonnen vandaag met een lange workshop over Astro, waar we hebben geleerd wat we precies kunnen doen met components ect.
 
