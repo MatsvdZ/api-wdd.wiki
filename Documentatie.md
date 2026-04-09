@@ -132,6 +132,45 @@ Verder met mijn idee uitwerken in canvas, en het toevoegen van API data om zo oo
 
 
 
+
+
+# Derde checkout (09-04)
+## Wat heb ik vandaag gedaan?
+Ik heb vandaag een aantal dingen gefixt. Ik heb het nu voor elkaar gekregen dat de planeten om de zon heen draaien, met de orbitTime die ik uit de API haal. Zo is de snelheid tussen de planeten onderling altijd juist.
+
+Daarnaast heb ik ook de juiste radius uit de API kunnen halen voor de groottes van de planeten. Hier heb ik wel een eigen scaling aan toe gepast zodat deze niet HEEL groot zijn ineens. Maar elke planeet wordt op dezelfde manier berekend, waardoor het relatief gezien dus wel overeen komt met de echte data.
+
+Ik heb vandaag ook de workshop van Jad gevolgd over localStorage en heb dit daarna ook meteen toegepast bij mijn project. Ik heb er voor gezorgd dat de positie van de planeten bewaard wordt wanneer je de pagina refreshed of verlaat. Dus dan kunnen de planeten vanaf hun laatste opgeslagen plek weer verder met hun rondje om de zon.
+
+<img width="727" height="182" alt="Screenshot 2026-04-09 at 14 02 56" src="https://github.com/user-attachments/assets/1528a0f7-55be-4834-9cb1-627d36909229" />
+
+<img width="702" height="241" alt="Screenshot 2026-04-09 at 14 03 38" src="https://github.com/user-attachments/assets/4cf9dbbc-fff2-4e7c-9b22-6a67c38116f1" />
+
+Ik heb vandaag ook ervoor gezorgd dat je nu makkelijk kun in- en uitzoomen met je scrollwheel, waardoor navigatie iets makkelijker wordt door het zonnestelsel.
+
+<img width="917" height="882" alt="Screenshot 2026-04-09 at 14 12 26" src="https://github.com/user-attachments/assets/f2255d1b-4646-4466-ab06-15081293825e" />
+
+Om de dag mee te eindigen hadden we een weekly nerd van Johann Huijkman.
+
+
+## Hoe lang duurde het?
+Ik heb vandaag zeker zo'n 4 uur aan mijn project kunnen werken. De rest van de tijd was voor de workshop en voor pauze.
+
+## Wat heb ik geleerd?
+Ik heb geleerd hoe localStorage in elkaar zit en hoe ik dit ook voor sessions zou kunnen doen. Dit heb ik toe kunnen passen om de posities van mijn planeten te onthouden.
+
+Verder heb ik geleerd hoe ik de planeten kan scalen, de afstand van de zon kan gebruiken en de orbit tijd kan gebruiken om zo kloppende data te gebruiken en deze aan te passen om het zo visueel kloppend te krijgen.
+
+## Wat ga ik volgende keer doen?
+Ik ga volgende keer aan de slag met het maken van de detail pagina. Ik ga het zo maken dat je op de planeten kan klikken en dat er dan een scherm komt met allemaal algemene data over de planeet. Daarna wil ik ook nog kijken of het me lukt om eventueel andere dingen toe te voegen zoals manen bij verschillende planeten.
+
+
+
+
+
+
+
+
 # Bronnen
 https://apis.scrimba.com/bored/documentation
 
@@ -146,6 +185,14 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_sha
 https://api.le-systeme-solaire.net/en/
 
 https://gist.github.com/callumlocke/cc258a193839691f60dd
+
+https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame
+
+https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+
+https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent
+
+https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations#moving-the-canvas-camera
 
 
 
