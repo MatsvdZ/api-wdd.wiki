@@ -182,6 +182,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_sha
 
 https://api.le-systeme-solaire.net/en/
 
+https://www.solarsystemscope.com/spacepedia/handbook/sun
+
 https://gist.github.com/callumlocke/cc258a193839691f60dd
 
 https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame
