@@ -178,8 +178,6 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
 
 https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 
-https://www.google.com/search?q=spinning+wheel+icon+svg&sca_esv=4fc16205ae347f9a&rlz=1C5CHFA_enNL1083NL1084&udm=2&biw=816&bih=963&sxsrf=ANbL-n6UYd3gFn_RBRPb-3Gqi5XaqCeUKw%3A1775051527561&ei=ByPNaZ_9Id3qi-gPu72C4A0&ved=0ahUKEwjfnIie5syTAxVd9QIHHbueANwQ4dUDCBI&uact=5&oq=spinning+wheel+icon+svg&gs_lp=Egtnd3Mtd2l6LWltZyIXc3Bpbm5pbmcgd2hlZWwgaWNvbiBzdmdI-glQAFjOCHAAeACQAQCYAUygAasDqgEBOLgBA8gBAPgBAZgCBKACxgHCAgYQABgHGB7CAgQQABgemAMAkgcBNKAHqwOyBwE0uAfGAcIHAzAuNMgHBoAIAQ&sclient=gws-wiz-img#sv=CAMSVhoyKhBlLU5nUkVCXzdXOG9KX1ZNMg5OZ1JFQl83VzhvSl9WTToOLTVmSF9rOC1VWWtqM00gBCocCgZtb3NhaWMSEGUtTmdSRUJfN1c4b0pfVk0YADABGAcgicy4jAlKCBABGAEgASgB
-
 https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes
 
 https://api.le-systeme-solaire.net/en/
