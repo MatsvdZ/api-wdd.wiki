@@ -164,10 +164,13 @@ Verder heb ik geleerd hoe ik de planeten kan scalen, de afstand van de zon kan g
 ## Wat ga ik volgende keer doen?
 Ik ga volgende keer aan de slag met het maken van de detail pagina. Ik ga het zo maken dat je op de planeten kan klikken en dat er dan een scherm komt met allemaal algemene data over de planeet. Daarna wil ik ook nog kijken of het me lukt om eventueel andere dingen toe te voegen zoals manen bij verschillende planeten.
 
+# Feedback gesprek (10-04)
+Ook vandaag hebben we weer een feedback gesprek gehad. Ik kreeg van Cyd twee grote punten aan feedback:
 
+- Nu aan de slag met meer functionaliteit, zoals detailpagina
+- Vormgeving kan ook wat spannender, bijvoorbeeld textures voor de planeten en eventueel animaties
 
-
-
+Dit is dan ook precies waar ik volgende keer aan wil gaan werken, dus dat komt mooi uit!
 
 
 
