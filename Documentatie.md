@@ -128,12 +128,6 @@ Verder heb ik dus meer geleerd over hoe Astro werkt. Ik ben al deels bekend met 
 Verder met mijn idee uitwerken in canvas, en het toevoegen van API data om zo ook juiste groottes en afstanden te krijgen.
 
 
-
-
-
-
-
-
 # Derde checkout (09-04)
 ## Wat heb ik vandaag gedaan?
 Ik heb vandaag een aantal dingen gefixt. Ik heb het nu voor elkaar gekregen dat de planeten om de zon heen draaien, met de orbitTime die ik uit de API haal. Zo is de snelheid tussen de planeten onderling altijd juist.
@@ -171,6 +165,26 @@ Ook vandaag hebben we weer een feedback gesprek gehad. Ik kreeg van Cyd twee gro
 - Vormgeving kan ook wat spannender, bijvoorbeeld textures voor de planeten en eventueel animaties
 
 Dit is dan ook precies waar ik volgende keer aan wil gaan werken, dus dat komt mooi uit!
+
+
+# Vierde checkout (15-04)
+Vandaag was er niet echt een checkout en heb ik niks kunnen doen aan API, omdat ik bij de Smashing conference was.
+
+
+# Vijfde checkout (16-04)
+## Wat heb ik vandaag gedaan?
+Ik heb vandaag gewerkt aan het geven van textures aan de planeten. Daarnaast heb ik ervoor gezorgd dat je nu op een planeet kan klikken en dat je dan wordt herleid naar de detail pagina. Hiervan moet ik de styling nog doen, maar technisch werkt het wel al allemaal.
+
+## Hoe lang duurde het?
+Ik heb er vandaag zo'n 4 uurtjes aan kunnen zitten.
+
+## Wat heb ik geleerd?
+Ik heb geleerd hoe ik images kan gebruiken in combinatie met canvas. Ook heb ik nu geleerd hoe je dynamische pagina's maakt met astro.
+
+## Wat ga ik volgende keer doen?
+Ik ga volgende keer door met de styling van de detail pagina en als ik meer tijd heb verder met andere functies voor op de hoofdpagina zelf.
+
+
 
 
 
