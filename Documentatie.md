@@ -185,11 +185,37 @@ Ik heb geleerd hoe ik images kan gebruiken in combinatie met canvas. Ook heb ik 
 Ik ga volgende keer door met de styling van de detail pagina en als ik meer tijd heb verder met andere functies voor op de hoofdpagina zelf.
 
 
+# Zesde checkout (22-04)
+## Wat heb ik vandaag gedaan?
+We begonnen vandaag met het online zetten van onze site op Render, dit ging alleen iets minder soepel dan dat ik had gehoopt, maar ik heb dit uiteindelijk gewoon kunnen fixen door te mijn code naar GitHub te pushen, waarna het wel werkte. 
+
+Nadat ik dit dus eindelijk gefixt had, ging ik door met het maken van de detail pagina. Ik heb hier een redelijk algemene layout op toegepast en gezorgd dat alle data netjes getoond wordt.
+
+Ik heb hierbij ook gewerkt met een baseLayout, en met componenten in Astro.
+
+Na de detail pagina heb ik een slider gemaakt, die de snelheid van de planeten aanpast, waardoor je deze snel en langzaam kunt laten draaien.
+
+## Hoe lang duurde het?
+Ik heb er vandaag in totaal zo'n 5 uur aan gewerkt, waarvan ik zeker 1,5 uur kwijt was aan Render.
+
+## Wat heb ik geleerd?
+Ik heb in Astro geoefend met het gebruik van componenten en een baseLayout, hierdoor heb ik mijn code dus iets beter kunnen ordenen.
+
+Ook heb ik weer geoefend met het maken van een slider die de value aanpast van mijn speed van mijn planeten.
+
+## Wat ga ik volgende keer doen?
+Ik ga volgende keer verder met het kijken of ik de detail pagina ook zou kunnen verwerken op de indexpagina, waardoor ik als het ware kan inzoomen op een planeet, en deze met een soepele animatie overgaat in een detailpagina.
+
+
+
+
+
+
+
 
 
 
 # Bronnen
-https://apis.scrimba.com/bored/documentation
 
 https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
 
@@ -210,6 +236,9 @@ https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
 https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent
 
 https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations#moving-the-canvas-camera
+
+
+
 
 
 
