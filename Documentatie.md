@@ -212,6 +212,29 @@ Ik ga volgende keer verder met het kijken of ik de detail pagina ook zou kunnen 
 
 
 
+# Zevende checkout (23-04)
+## Wat heb ik vandaag gedaan?
+Ik ben vandaag begonnen met de zon een texture en een glow geven.
+
+
+<img width="647" height="731" alt="Screenshot 2026-04-23 at 11 41 31" src="https://github.com/user-attachments/assets/e0b72509-b123-438f-b755-0a1577833666" />
+
+Ook heb ik vandaag de maan toegevoegd aan de aarde. Ik heb het voor nu gehouden bij alleen de aarde, omdat als ik alle manen probeer te tekenen begint de computer het helaas erg zwaar te hebben. Dus dit is voor nu even geen optie. 
+
+<img width="615" height="310" alt="Screenshot 2026-04-23 at 15 58 00" src="https://github.com/user-attachments/assets/863f2fb4-91e1-4388-a4f1-a696e3a459c0" />
+
+<img width="469" height="392" alt="Screenshot 2026-04-23 at 15 59 11" src="https://github.com/user-attachments/assets/0441a88f-b351-49d3-b7f0-746a49f22dfb" />
+
+## Hoe lang duurde het?
+Ik heb vandaag ongeveer zo'n 5 uur aan mijn project gewerkt, dit is wel inclusief een hele hoop troubleshooting voor het werkend krijgen van de maan.
+
+## Wat heb ik geleerd?
+Ik heb vandaag geleerd hoe ik met JS ook in mijn geval manen los op kan vragen bij de API en deze koppelen aan de juiste planeet. In dit geval is dit dus alleen nog de aarde samen met onze maan.
+
+## Wat ga ik volgende keer doen?
+Volgende keer heb ik het voortgang gesprek met Cyd. Hierin krijg ik te horen wat ik nog zou kunnen doen, omdat ik het gevoel heb dat ik nog wat mis.
+
+
 
 
 
@@ -236,6 +259,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
 https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent
 
 https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations#moving-the-canvas-camera
+
+https://nl.dreamstime.com/royalty-vrije-stock-foto-s-de-close-up-van-de-zon-lava-image7888418
 
 
 
