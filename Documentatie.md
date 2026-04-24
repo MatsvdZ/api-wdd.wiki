@@ -207,11 +207,6 @@ Ook heb ik weer geoefend met het maken van een slider die de value aanpast van m
 Ik ga volgende keer verder met het kijken of ik de detail pagina ook zou kunnen verwerken op de indexpagina, waardoor ik als het ware kan inzoomen op een planeet, en deze met een soepele animatie overgaat in een detailpagina.
 
 
-
-
-
-
-
 # Zevende checkout (23-04)
 ## Wat heb ik vandaag gedaan?
 Ik ben vandaag begonnen met de zon een texture en een glow geven.
@@ -235,7 +230,21 @@ Ik heb vandaag geleerd hoe ik met JS ook in mijn geval manen los op kan vragen b
 Volgende keer heb ik het voortgang gesprek met Cyd. Hierin krijg ik te horen wat ik nog zou kunnen doen, omdat ik het gevoel heb dat ik nog wat mis.
 
 
+# Feedback gesprek (24-04)
+Vandaag had ik weer een feedback gesprek met Cyd. Na het laten zien van al mijn aanpassingen heb ik de volgende feedback gekregen wat ik nog kan verwerken in mijn site:
 
+## Notes feedback
+- View transitions werken anders in astro
+- Inzoomen op planeet voor detailpagina
+- 3D model voor planeet / layout grote planeet
+- Hoe ver is planeet van zon in, Burj khalifa ect
+- Gravity vergeleken met aarde
+- Gradenmeter
+- Kelvin uitschrijven / omrekenen naar celcius
+
+Deze aanpassingen zou wel moeten lukken denk ik.
+
+Verder ben ik na vandaag lekker naar huis gegaan en heb ik vakantie gevierd!
 
 
 # Bronnen
