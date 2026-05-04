@@ -78,15 +78,16 @@ Ik kan niet alles 1-op-1 op schaal kunnen tekenen. De afstanden in de API zijn g
 
 ## Aanpak
 Ik ga dus het volgende doen:
-- API gebruiken voor de echte data
+- API gebruiken voor de echte data (Solar System OpenData API)
 - Een gestileerde versie van het zonnestelsel tekenen
 - Afstanden en groottes apart schalen
 - Banen animeren
 
 Ik wil het op deze manier in elkaar zetten:
-- Canvas met de zon in het midden van het scherm
+- Canvas met de zon in het midden van het scherm (Canvas API)
 - Planeten als cirkels op banen
 - Klik op een planeet voor meer details
+- Planeet locaties onthouden (LocalStorage API)
 
 op de detailpagina komt dan te staan:
 - Naam
@@ -245,6 +246,78 @@ Vandaag had ik weer een feedback gesprek met Cyd. Na het laten zien van al mijn 
 Deze aanpassingen zou wel moeten lukken denk ik.
 
 Verder ben ik na vandaag lekker naar huis gegaan en heb ik vakantie gevierd!
+
+# De laatste loodjes
+In de laatste paar dagen voor mijn gesprek heb ik nog de allerlaatste feedback verwerkt die ik heb gekregen, helaas heb ik niet alles kunnen doen vanwege tijdnood, maar ik heb mijn best gedaan.
+
+Ik heb vooral gewerkt aan de detailpagina van de site.
+
+## Axis tilt meter
+Ik heb voor het aantal graden dat een planeet is gekanteld een visuele meter gemaakt. Deze laat dus de hoek van de as zien als een lijn binnen een cirkel. Dan zie je meteen hoe erg de as gedraaid is ten opzichte van rechtop.
+
+<img width="236" height="274" alt="Screenshot 2026-05-05 at 01 15 30" src="https://github.com/user-attachments/assets/b50d67ed-4a27-4d65-99ca-b876da9cbff6" />
+
+## Temperatuur meter
+Ik heb nu de temperatuur niet alleen als getal, maar ook als balk visueel gemaakt. De temperatuur is nu ook omgerekend van Kelvin naar Celcius, en de temperatuur van de planeten wordt vergeleken met die van Aarde.
+
+<img width="195" height="182" alt="Screenshot 2026-05-05 at 01 26 08" src="https://github.com/user-attachments/assets/87d20c65-6505-4d3a-bbae-6436583c7bb2" />
+
+## Afstand tot zon in bekende objecten
+Cyd wil zich graag de afstand beter voor kunnen stellen ten opzicht van de zon, dus daar heb ik voor gezorgd. Nu kun je van elke planeet de afstand tot de zon zien, in het aantal Eiffeltorens, Burj Khalifa's en ook Statues of liberty.
+
+<img width="222" height="227" alt="Screenshot 2026-05-05 at 01 26 21" src="https://github.com/user-attachments/assets/028ef5fc-64bb-43a0-8e96-36be3f551f9b" />
+
+
+## Gravity vergelijking
+De zwaartekracht van elke planeet wordt nu vergeleken met die van de aarde. Ook staat hier nu bij of de zwaartekracht dan sterker of zwakker is, en keer hoeveel. Daarbij heb ik ook een vergelijking gemaakt door te berekenen hoe zwaar iemand is op die desbetreffende planeet. Daardoor kan je het nog net een beetje beter inschatten.
+
+<img width="218" height="172" alt="Screenshot 2026-05-05 at 01 26 34" src="https://github.com/user-attachments/assets/9f3b3ba9-cc76-43d5-80b2-ce0f651d73c6" />
+
+De toevoegingen zorgen er dus vooral voor dat het niet alleen cijfers zijn, maar dat alles ook iets beter te begrijpen is.
+
+Daarnaast heb ik ook gewoon de algemene layout van de pagina veranderd, waardoor het nu iets cleaner is geworden.
+
+<img width="1728" height="961" alt="Screenshot 2026-05-05 at 01 37 27" src="https://github.com/user-attachments/assets/5b550bd2-afb6-4dda-9bca-03e08deb9392" />
+
+## Wat is helaas niet gelukt
+Tijdens het maken was het de bedoeling om een soepele overgang te maken tussen het canvas en de detailpagina. Hierbij zou je dus op een planeet klikken en dan inzoomen op de planeet om zo naar de detail pagina te gaan. Helaas is dit mij niet gelukt ivm de tijd.
+
+
+
+# Alles nog even kort samengevat
+Voor het vak API heb ik dus een interactieve visualisatie van het zonnenstelsel ontwikkeld. Dit heb ik gedaan aan de hand van de data van de Solar System OpenData API. Hierbij heb ik ook de Canvas API, en de LocalStorage API gebruikt. 
+
+In mijn zonnestelsel draaien planeten realistisch rond de zon op basis van echte data. Door middel van een camera en zoom, kan je over het hele canvas heen navigeren naar alle planeten.
+
+Elke planeet heeft een detailpagina waarin aanvullende informatie staat. Hierin heb ik nu dus ook wat meer visuele elementen toegevoegd om de ervaring te verbeteren. 
+
+Ik heb nu dus:
+- een axis tilt meter om de helling van de planeet te weergeven
+- een temperatuur meter die de temperatuur toont in celcius en vergeleken wordt met aarde
+- de afstand tot de zon laten zien aan de hand van echte objecten, om zo de schaal beter over te laten komen
+- een zwaartekracht vergelijking gemaakt, die ook je gewicht berekent op basis van de zwaartekracht op die specifieke planeet
+
+
+# Reflectie
+Tijdens dit project heb ik erg veel geleerd over het combineren van API-data met nieuwe, voor mij, technieken zoals de Canvas API en de LocalStorage API. 
+
+In het begin was het even lastig om een leuk, maar ook uitdagen concept te bedenken, maar met een beetje hulp van Cyd kwam ik hier gelukkig na een eerst (wat saaier) idee op een leuk tweede idee. 
+
+Eenmaal aan het begin van mijn project lag mijn focus heel erg op het technische gedeelte van mijn zonnestelsel. Denk dan aan het fetchen en werkend krijgen van de data op mijn canvas. Dit was in het begin nog helemaal nieuw, en iets waar ik dus even mee moest experimenteren. Naarmate het steeds beter ging, ging ik meer nadenken over hoe ik de data kan tonen en hoe ik dit interessant kan maken. Ook hier heb ik in de feedback gespreken stappen in gezet door goede ideeën van zowel klasgenoten als Cyd. 
+
+Een belangrijk inzicht wat ik daar van heb gekregen, is dat echte ruwe data en cijfers (zoals kilometers en Kelvin) soms lastig te interpreteren is. Daarom heb ik ervoor gekozen om deze data meer visueel te maken door deze ook te vergelijken met dingen die je als mens zijnde al kent. Dit maakt het voor mensen een stuk interessanter en beter te begrijpen, want het zijn nogal grote en lastige getallen om je voor te stellen. Daarnaast is de functie van het opslaan van de posities van de planeten erg fijn en geeft net even dat beetje detail waar ik van hou.
+
+Daarnaast heb ik ook in Astro leren werken. Hierin heb ik met componenten gewerkt waardoor mijn code net dat beetje overzichtelijker en wat beter gestructureerd is geworden. De eerste weken gebruikte ik nog geen componenten, maar dit heb ik later omgezet en dat werkte al beter.
+
+Wat wel echt een stuk beter had gekund was de tijdsplanning. Ik wou eigenlijk nog een vloeiende animatie maken tussen mijn canvas en de detailpagina, maar hier had ik helaas niet genoeg tijd meer voor. Hier had ik eigenlijk al eerder mee moeten beginnen, maar helaas is het nu eenmaal wat het is. 
+
+Ik ben dan ook nog steeds wel tevreden met mijn eindproduct. Ik heb nieuwe technische vaardigheden ontwikkeld maar ook geleerd om na te denken over hoe ik iets daadwerkelijk interessanter en begrijpelijker kan maken door de cijfers op een wat andere manier te tonen.
+
+
+
+
+
+
 
 
 # Bronnen
