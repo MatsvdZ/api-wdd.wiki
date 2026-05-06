@@ -344,9 +344,11 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_anima
 
 https://nl.dreamstime.com/royalty-vrije-stock-foto-s-de-close-up-van-de-zon-lava-image7888418
 
+https://dev.to/ivanadokic/javascript-array-methods-filter-map-reduce-and-sort-32m5
 
+https://developer.mozilla.org/en-US/docs/Web/API/Window/innerWidth
 
-
+https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event
 
 
 
